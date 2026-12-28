@@ -1,0 +1,25 @@
+# Captures and datasets are too large for git and can hold private traffic
+*.pcap
+*.pcapng
+/data/
+*.zip
+
+# Keys and secrets
+*.key
+*.pem
+.env
+
+# Trained models
+*.joblib
+*.pt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
