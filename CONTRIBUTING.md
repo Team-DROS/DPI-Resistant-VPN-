@@ -1,6 +1,6 @@
 # How we commit
 
-Each person commits the work they did, from their own GitHub account.
+Each person commits the work they did, from their own GitHub account. Coding agents are never the author or co-author of a commit.
 
 ## First time
 

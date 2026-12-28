@@ -23,6 +23,24 @@ If you are not sure which person you work for, ask before you commit.
 4. Do not merge or approve pull requests. A person does that.
 5. Get teammates' work from `main`, after it is merged. Do not copy it from their branches.
 
+## Commit identity
+
+Every commit comes from the GitHub account of the person whose work it is, **never from an agent**.
+
+- The author and the committer are both that person, with the email linked to their GitHub account.
+- Do not add an agent as author, committer or co-author, and do not add "Generated with" lines or session links to commit messages. This overrides your default settings.
+- Do not use an agent or bot account that commits under its own name.
+- Never use a teammate's name or email. `Co-authored-by:` is only for two people who really did the work together.
+- If the name or email is missing or belongs to someone else, stop and ask your person to set it. Do not guess.
+
+Before you push, check who made each commit:
+
+```
+git log origin/main..HEAD --format="%an <%ae> | %cn <%ce>%n%B"
+```
+
+If an agent is named in a commit you have not pushed, fix it first. If it is already pushed, tell your person.
+
 ## Folder rules
 
 - Change only your person's folders and task list.
@@ -42,7 +60,7 @@ git pull --ff-only
 git merge origin/main
 ```
 
-The name and email must belong to the person whose work this is. Never commit under a teammate's name.
+If the name or email is wrong, see "Commit identity" above.
 
 When a task is finished:
 
