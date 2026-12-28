@@ -10,3 +10,5 @@ Owner: Srinath. Hiding modes that can each be switched on or off.
 | Dummy packets | only if time allows | 3 |
 
 Put the active settings in the log, so each capture can be labelled correctly.
+
+Padding and splitting happen before encryption, and jitter after it. See section 6 of the [design note](../../docs/design-note.md).
