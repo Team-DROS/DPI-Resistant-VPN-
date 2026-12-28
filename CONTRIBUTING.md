@@ -15,12 +15,20 @@ This repository is public, so commit emails are visible. To hide yours, use the 
 
 On a shared laptop, check `git config user.name` before each commit. It must name the person who did the work.
 
+## Your branch
+
+Each person has one branch and commits only there: `srinath`, `umasuthan`, `pranesh` or `mohalraj`. Nobody pushes straight to `main`.
+
 ## Each change
 
-1. Update and branch: `git switch main && git pull && git switch -c short-topic`
+Replace `<branch>` with yours.
+
+1. Update: `git fetch origin && git switch <branch> && git pull --ff-only && git merge origin/main`
 2. Commit in small steps, with a message that says what changed.
-3. Push and open a pull request. Ask someone who uses your part to review it.
-4. Tick the finished task in your file under `docs/tasks` in the same pull request.
+3. Tick the finished task in your file under `docs/tasks`.
+4. Push with `git push origin <branch>`, and open a pull request into `main`. If one is already open from your branch, the push updates it.
+5. Ask someone who uses your part to review it.
+6. Merge with **Create a merge commit**, not squash or rebase, and **do not delete the branch**. You keep using it all semester.
 
 Aim for at least one pull request a week.
 
